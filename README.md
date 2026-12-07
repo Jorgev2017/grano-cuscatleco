@@ -11,7 +11,7 @@ Landing page de café de especialidad de El Salvador. Construida con **Next.js (
 
 ## Instalación local
 ```bash
-git clone <URL_DEL_REPO>
+git clone <https://github.com/Jorgev2017/grano-cuscatleco>
 cd <carpeta>
 npm install
 cp .env.example .env.local   # completa tus valores
