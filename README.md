@@ -1,36 +1,31 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ☕ Grano Cuscatleco
 
-## Getting Started
+Landing page de café de especialidad de El Salvador. Construida con **Next.js (App Router)** y **Supabase**.
 
-First, run the development server:
+## Características
+- Server Components consumiendo Supabase
+- Rutas dinámicas: `/regiones/[slug]` (con `searchParams` para filtrar) y `/cafes/[id]`
+- `generateStaticParams`, layout anidado, `loading.tsx`, `error.tsx` y `not-found.tsx`
+- RLS activado: lectura pública, sin escritura para `anon`
+- Diseño responsive con Tailwind CSS
 
+## Instalación local
 ```bash
+git clone <URL_DEL_REPO>
+cd <carpeta>
+npm install
+cp .env.example .env.local   # completa tus valores
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Base de datos
+Ejecuta `supabase.sql` en el SQL Editor de Supabase (crea tablas, 8 registros y políticas RLS).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Variables de entorno
+| Variable | Descripción |
+|---|---|
+| `NEXT_PUBLIC_SUPABASE_URL` | URL del proyecto Supabase |
+| `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Clave pública anon |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Despliegue
+Desplegado en Vercel con las mismas variables de entorno.
